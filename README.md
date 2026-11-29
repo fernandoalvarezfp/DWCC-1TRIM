@@ -1,13 +1,36 @@
 # Cuaderno DWCC · Primer trimestre
 
+Material de **Desarrollo web en entorno cliente** para Ciclo Superior: un [temario evaluable de siete bloques](INDICE.md), un manual con buscador sin conexión y un laboratorio de JavaScript con autocorrección.
+
 ## Empieza aquí
+
+| Si quieres… | Por dónde empezar |
+| --- | --- |
+| Consultar el manual para el examen | Descarga el [ZIP del manual](https://github.com/fernandoalvarezfp/DWCC-1TRIM/raw/refs/heads/main/DWCC-1TRIM-examen.zip), extráelo entero y abre `index.html`. Las explicaciones, los ejemplos y el buscador funcionan sin internet; MDN es ampliación externa. |
+| Practicar sin instalar herramientas | Descarga el [ZIP de prácticas](https://github.com/fernandoalvarezfp/DWCC-1TRIM/raw/refs/heads/main/DWCC-1TRIM-practicas.zip), extráelo y abre `ejercicios/index.html`. Incluye las plantillas y los casos para comprobar a mano. |
+| Resolver ejercicios y pasar sus pruebas automáticas | Clona el repositorio con los comandos siguientes y sigue las instrucciones de [autocorrección](#autocorrección). |
 
 ```sh
 git clone https://github.com/fernandoalvarezfp/DWCC-1TRIM.git
 cd DWCC-1TRIM
 ```
 
-**Para practicar:** abre `ejercicios/index.html`, elige una actividad y edita su `app.js`. En 07 y 10 también construirás el formulario en `index.html`. Guarda y recarga para probar. **Para consultar el manual:** extrae `DWCC-1TRIM-examen.zip` y abre el `index.html` de la carpeta extraída. Ninguna de estas dos tareas requiere instalar dependencias.
+## Laboratorio de prácticas
+
+Abre `ejercicios/index.html` **desde la carpeta local**. Elige una actividad, lee el encargo y edita su `app.js`. Guarda, recarga el navegador y prueba los casos del enunciado. El HTML y el CSS vanilla están preparados; solo en **07** y **10** escribirás también el HTML del formulario. En **01–04**, los controles ya están conectados: puedes centrarte en JavaScript antes de estudiar el DOM.
+
+| Práctica o proyecto | Carpeta dentro de `ejercicios/` |
+| --- | --- |
+| Tarifa de reprografía | `01-fundamentos` |
+| Archivo de la emisora | `02-cadenas` |
+| Ruta de reparto | `03-arrays` |
+| Ficha de catálogo | `04-objetos` |
+| Cartelera de aula | `05-dom` |
+| Mesa de sonido | `06-eventos` |
+| Objetos perdidos | `07-formularios` |
+| Proyecto: Préstamo de equipos | `08-prestamos` |
+| Proyecto: La comanda de la cafetería | `09-cafeteria` |
+| Proyecto: Inscripciones a talleres | `10-reservas` |
 
 ### Autocorrección
 
@@ -33,13 +56,13 @@ Sustituye el nombre por el de tu carpeta de actividad. Las pruebas **01–04** l
 
 **Es normal que las prácticas fallen al clonar:** las plantillas están sin resolver. Edita tus archivos en `ejercicios/`, no los del corrector en `tests/`, y repite la prueba del tema. Las pruebas comprueban los casos indicados; revisa también los requisitos del enunciado sobre accesibilidad, estructura y elección de métodos. Si quieres subir tus propias soluciones, crea un *fork* en tu cuenta y clona tu copia.
 
-## Mantener los apuntes
+## Mantenimiento docente
 
-Para redactar o ampliar un tema, consulta la [guía de autoría](AGENTS.md): recoge la estructura acordada y una ficha modelo.
+Consulta [AGENTS.md](AGENTS.md) antes de cambiar el material: contiene la ficha modelo, los criterios de diseño de las prácticas y cómo mantener alineados el enunciado, la plantilla y las pruebas.
 
-## Laboratorio de prácticas
+### Actualizar el laboratorio
 
-Abre [ejercicios/index.html](ejercicios/index.html) para acceder a siete prácticas y tres proyectos con plantillas y pruebas de aceptación. El alumnado edita `app.js` en cada actividad y escribe además el formulario en las actividades 07 y 10. El CSS está resuelto. Las cuatro primeras comparten `ejercicios/banco.js`, que conecta la pantalla con la función que se debe implementar.
+Edita la actividad en `ejercicios/` y su prueba en `tests/`. Las cuatro primeras comparten `ejercicios/banco.js`; todas usan `ejercicios/base.css`. Al modificar una plantilla, comprueba que su prueba distingue la plantilla sin resolver de una implementación válida.
 
 Para repartir o regenerar el paquete de prácticas, ejecuta desde esta carpeta:
 
@@ -49,9 +72,11 @@ python3 -m zipfile -c DWCC-1TRIM-practicas.zip ejercicios/
 
 Extrae el ZIP entero y abre `ejercicios/index.html`. No se necesita instalar nada ni ejecutar el generador de apuntes para trabajar con las prácticas.
 
+### Actualizar el manual
+
 `INDICE.md` es la fuente del temario. Cada bloque tiene un archivo en `fichas/` con una sección por punto del índice, un ejemplo y referencias MDN. `ejemplos.md` contiene los ejemplos de cierre. Los SVG editables están en `img/`. Para cambiar la portada, guarda `img/portada.png` o `img/portada.webp` (se prefiere el PNG si existen ambos).
 
-## Ver la web en local
+#### Ver la web en local
 
 Desde esta carpeta, con Python 3.12:
 
@@ -62,9 +87,9 @@ python3 preparar.py
 .venv/bin/zensical serve
 ```
 
-Abre la dirección local que indica Zensical. Tras cambiar el índice, los ejemplos o las imágenes, ejecuta `python3 preparar.py` otra vez. No edites `fuentes-web/`: se genera a partir de los originales.
+Abre la dirección local que indica Zensical. Tras cambiar el índice, las fichas, los ejemplos o las imágenes, ejecuta `python3 preparar.py` otra vez. No edites `fuentes-web/`: se genera a partir de los originales.
 
-## Generar la edición estática
+#### Generar la edición estática
 
 ```sh
 python3 preparar.py
@@ -73,7 +98,7 @@ python3 preparar.py
 
 La web lista para servir queda en `site/`. La compilación no publica nada en GitHub.
 
-## Entregar al alumnado para el examen
+#### Entregar al alumnado para el examen
 
 ```sh
 .venv/bin/python empaquetar.py
