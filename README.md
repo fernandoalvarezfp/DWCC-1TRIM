@@ -2,6 +2,8 @@
 
 Material de **Desarrollo web en entorno cliente** para Ciclo Superior: un [temario evaluable de siete bloques](INDICE.md), un manual con buscador sin conexión y un laboratorio de JavaScript con autocorrección.
 
+**[Abrir el manual en línea](https://fernandoalvarezfp.github.io/DWCC-1TRIM/)**. Para el examen sin conexión, utiliza el ZIP indicado a continuación.
+
 ## Empieza aquí
 
 | Si quieres… | Por dónde empezar |
@@ -96,7 +98,11 @@ python3 preparar.py
 .venv/bin/zensical build --clean --strict
 ```
 
-La web lista para servir queda en `site/`. La compilación no publica nada en GitHub.
+La web lista para servir queda en `site/`. La compilación local no publica nada en GitHub.
+
+#### Publicación en GitHub Pages
+
+El [flujo de Pages](.github/workflows/pages.yml) valida el manual en cada *pull request* a `main`. Al actualizar `main`, vuelve a generarlo y publica `site/` si la compilación pasa. Puedes consultar el resultado o repetir el despliegue desde [Actions → Publicar el manual en Pages](https://github.com/fernandoalvarezfp/DWCC-1TRIM/actions/workflows/pages.yml). El ZIP del examen se genera por separado.
 
 #### Entregar al alumnado para el examen
 
