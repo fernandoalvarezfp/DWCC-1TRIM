@@ -1,0 +1,11 @@
+.venv/
+.cache/
+fuentes-web/
+site/
+__pycache__/
+node_modules/
+test-results/
+playwright-report/
+.env
+.env.*
+*.pem

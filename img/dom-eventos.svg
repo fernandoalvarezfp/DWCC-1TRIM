@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
+  <title id="title">Un clic en el botón llega a la tarjeta</title>
+  <desc id="desc">El botón está dentro de un artículo. Al pulsarlo, el clic burbujea desde el botón hasta el artículo. En el manejador del artículo, target es el botón y currentTarget es el artículo.</desc>
+  <defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dbd2c4"/></pattern></defs>
+  <rect width="760" height="480" rx="24" fill="#faf6ea"/><rect width="760" height="480" rx="24" fill="url(#grid)"/>
+  <g font-family="system-ui, sans-serif" fill="#213249">
+    <text x="28" y="39" font-size="15" font-weight="700" letter-spacing="2">LÁMINA 02  /  EVENTOS</text>
+    <g font-size="18" font-weight="650"><text x="34" y="84">Vista del navegador</text><text x="416" y="84">Árbol del DOM</text></g>
+    <g stroke="#253449" stroke-width="2.5">
+      <rect x="35" y="111" width="320" height="233" rx="14" fill="#fffdf7"/><path d="M35 146h320" fill="none"/>
+      <g fill="#f4cf74"><circle cx="54" cy="129" r="4"/><circle cx="70" cy="129" r="4"/><circle cx="86" cy="129" r="4"/></g>
+      <rect x="62" y="169" width="263" height="148" rx="12" fill="#a1dbcb"/>
+      <rect x="87" y="246" width="116" height="45" rx="9" fill="#ffab93"/>
+      <path d="m178 272 10 39 7-13 14-3z" fill="#fffdf7"/>
+      <path d="M510 155v156" fill="none"/>
+      <rect x="420" y="111" width="180" height="46" rx="10" fill="#fffdf7"/>
+      <rect x="420" y="196" width="180" height="46" rx="10" fill="#a1dbcb"/>
+      <rect x="420" y="282" width="180" height="46" rx="10" fill="#ffab93"/>
+      <path d="M604 305 C688 305 688 219 607 219" stroke="#9d422e" stroke-width="4" fill="none"/><path d="m617 212-11 7 11 7" stroke="#9d422e" stroke-width="4" fill="none"/>
+    </g>
+    <text x="86" y="211" font-size="22" font-weight="700">Tarjeta</text><text x="112" y="274" font-size="18">Botón</text>
+    <g font-family="monospace" font-size="21" text-anchor="middle"><text x="510" y="141">body</text><text x="510" y="226">article</text><text x="510" y="312">button</text></g>
+    <rect x="27" y="374" width="706" height="79" rx="12" fill="#213249"/>
+    <g fill="#fffdf7"><text x="45" y="402" font-size="17">Dentro del manejador de la tarjeta:</text><text x="45" y="433" font-family="monospace" font-size="20">target: button</text><text x="352" y="433" font-family="monospace" font-size="20">currentTarget: article</text></g>
+  </g>
+</svg>

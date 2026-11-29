@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
+  <title id="title">Qué casillas aparecen en FormData</title>
+  <desc id="desc">Dos casillas habilitadas comparten el nombre turno. Mañana está marcada y tarde no. FormData contiene solamente el par turno y mañana; no hay un valor false para tarde.</desc>
+  <defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dbd2c4"/></pattern></defs>
+  <rect width="760" height="480" rx="24" fill="#faf6ea"/><rect width="760" height="480" rx="24" fill="url(#grid)"/>
+  <g font-family="system-ui, sans-serif" fill="#213249">
+    <text x="28" y="39" font-size="15" font-weight="700" letter-spacing="2">LÁMINA 03  /  FORMULARIOS</text>
+    <g font-size="18" font-weight="650"><text x="36" y="93">Dos casillas habilitadas</text><text x="466" y="93">Una entrada en FormData</text></g>
+    <g stroke="#253449" stroke-width="2.5">
+      <rect x="36" y="118" width="298" height="218" rx="14" fill="#fffdf7"/>
+      <rect x="64" y="192" width="29" height="29" rx="4" fill="#a1dbcb"/><path d="m70 205 6 7 12-14" fill="none" stroke-width="3.5"/>
+      <rect x="64" y="255" width="29" height="29" rx="4" fill="#fffdf7"/>
+      <path d="M356 226h61m-10-8 10 8-10 8" fill="none" stroke-width="3.5"/>
+      <path d="m451 212 133-94 134 94v123H451z" fill="#ffab93"/>
+      <rect x="474" y="169" width="222" height="112" rx="10" fill="#fffdf7"/>
+      <path d="m451 212 133 75 134-75v123H451z" fill="#f4cf74"/>
+    </g>
+    <text x="62" y="161" font-size="19" font-family="monospace">name="turno"</text><text x="112" y="216" font-size="24">Mañana</text><text x="112" y="279" font-size="24">Tarde</text>
+    <text x="585" y="211" font-size="20" font-family="monospace" text-anchor="middle">turno = mañana</text>
+    <rect x="27" y="374" width="706" height="79" rx="12" fill="#213249"/>
+    <g fill="#fffdf7"><text x="45" y="404" font-size="20">La casilla sin marcar se omite.</text><text x="45" y="434" font-size="18">No se envía «tarde» ni se envía un valor false.</text></g>
+  </g>
+</svg>

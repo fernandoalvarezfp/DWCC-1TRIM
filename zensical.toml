@@ -1,0 +1,38 @@
+[project]
+site_name = "DWCC · Primer trimestre"
+site_description = "Cuaderno de JavaScript para el alumnado de Desarrollo web en entorno cliente."
+docs_dir = "fuentes-web"
+site_dir = "site"
+use_directory_urls = false
+nav = [
+  { "Inicio" = "index.md" },
+  { "01 · Fundamentos" = "fundamentos.md" },
+  { "02 · Cadenas" = "cadenas.md" },
+  { "03 · Arrays" = "arrays.md" },
+  { "04 · Objetos" = "objetos.md" },
+  { "05 · DOM" = "dom.md" },
+  { "06 · Eventos" = "eventos.md" },
+  { "07 · Formularios" = "formularios.md" },
+]
+
+[project.theme]
+language = "es"
+font = false
+features = ["content.code.copy", "navigation.footer", "navigation.top", "search.highlight"]
+
+[project.plugins.search]
+
+[project.plugins.offline]
+
+[project.extra]
+polyfills = ["vendor/iframe-worker-shim.js"]
+
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Cambiar a modo oscuro"
+
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Cambiar a modo claro"

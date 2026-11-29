@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
+  <title id="title">Tres operaciones sobre el mismo array</title>
+  <desc id="desc">La entrada es [2, 3, 2]. map duplica cada número y devuelve [4, 6, 4]; filter conserva los pares y devuelve [2, 2]; reduce suma los números desde cero y devuelve el número 7.</desc>
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dbd2c4"/></pattern>
+    <g id="input" stroke="#253449" stroke-width="2">
+      <circle r="19" fill="#ffab93"/><circle cx="52" r="19" fill="#a1dbcb"/><circle cx="104" r="19" fill="#ffab93"/>
+      <g fill="#18283d" stroke="none" font-size="20" font-weight="700" text-anchor="middle"><text y="7">2</text><text x="52" y="7">3</text><text x="104" y="7">2</text></g>
+    </g>
+    <g id="arrow" fill="none" stroke="#34465b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0h60m-9-7 9 7-9 7"/></g>
+  </defs>
+  <rect width="760" height="480" rx="24" fill="#faf6ea"/><rect width="760" height="480" rx="24" fill="url(#grid)"/>
+  <g font-family="system-ui, sans-serif" fill="#213249">
+    <text x="28" y="39" font-size="15" font-weight="700" letter-spacing="2">LÁMINA 01  /  ARRAYS</text>
+    <g font-size="17" font-weight="600"><text x="220" y="85">Entrada</text><text x="505" y="85">Resultado</text></g>
+    <g fill="#fffdf7" stroke="#c9c3b7"><rect x="19" y="100" width="722" height="90" rx="14"/><rect x="19" y="204" width="722" height="90" rx="14"/><rect x="19" y="308" width="722" height="90" rx="14"/></g>
+    <g font-family="monospace" font-size="24" font-weight="700"><text x="38" y="142">map</text><text x="38" y="246">filter</text><text x="38" y="350">reduce</text></g>
+    <g font-size="16"><text x="38" y="168">Duplicar</text><text x="38" y="272">Solo pares</text><text x="38" y="376">Sumar desde 0</text></g>
+    <use href="#input" x="232" y="145"/><use href="#input" x="232" y="249"/><use href="#input" x="232" y="353"/>
+    <use href="#arrow" x="394" y="145"/><use href="#arrow" x="394" y="249"/><use href="#arrow" x="394" y="353"/>
+    <g stroke="#253449" stroke-width="2"><rect x="508" y="126" width="38" height="38" rx="5" fill="#ffab93"/><rect x="560" y="126" width="38" height="38" rx="5" fill="#a1dbcb"/><rect x="612" y="126" width="38" height="38" rx="5" fill="#ffab93"/><circle cx="527" cy="249" r="19" fill="#ffab93"/><circle cx="579" cy="249" r="19" fill="#ffab93"/><rect x="508" y="333" width="110" height="40" rx="20" fill="#f4cf74"/></g>
+    <g font-size="20" font-weight="700" text-anchor="middle"><text x="527" y="152">4</text><text x="579" y="152">6</text><text x="631" y="152">4</text><text x="527" y="256">2</text><text x="579" y="256">2</text><text x="563" y="360">7</text></g>
+    <text x="30" y="449" font-size="18">Transformar cada valor · seleccionar valores · acumular un resultado</text>
+  </g>
+</svg>

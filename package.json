@@ -1,0 +1,13 @@
+{
+  "name": "dwcc-primer-trimestre",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autocorrección del laboratorio de Desarrollo web en entorno cliente",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:lista": "playwright test --list"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "@playwright/test": "1.65.1" }
+}
