@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>13 · Solicitud de adopción</title>
+  <link rel="stylesheet" href="../base.css">
+  <script defer src="app.js"></script>
+</head>
+<body><main>
+  <a href="../index.html">← Laboratorio</a>
+  <header>
+    <p class="sello">13 / Ejercicio tipo de formularios · HTML + JS</p>
+    <h1>Solicitud de adopción · Refugio Patitas</h1>
+    <p>El refugio necesita saber quién solicita la adopción, qué mascota prefiere y qué condiciones ofrece su hogar. El formulario debe validar la solicitud y mostrarla en la consola sin enviarla a un servidor.</p>
+  </header>
+  <h2>Tu encargo</h2>
+  <p>Construye el formulario en la zona de trabajo de <code>index.html</code>. Asocia cada control a una etiqueta, añade ejemplos de entrada y usa los siguientes nombres tanto para los campos como para las propiedades del objeto resultante:</p>
+  <ul>
+    <li><code>nombre</code>: obligatorio, de 4 a 40 caracteres. Comprueba la longitud mínima después de quitar los espacios exteriores.</li>
+    <li><code>email</code>: correo obligatorio. <code>codigoPostal</code>: texto obligatorio de exactamente cinco dígitos; valida con <code>pattern</code> y conserva los ceros iniciales.</li>
+    <li><code>edad</code>: entero obligatorio de 18 a 99, ambos incluidos.</li>
+    <li><code>mascota</code>: desplegable obligatorio con una opción inicial vacía y las opciones Perro, Gato y Conejo.</li>
+    <li><code>condiciones</code>: cuatro casillas opcionales en un <code>fieldset</code> con leyenda. Usa como valores «Vivienda con terraza o jardín», «He tenido mascotas antes», «Convivo con niños pequeños» y «Teletrabajo / tiempo en casa».</li>
+  </ul>
+  <p>Valida en el HTML con los tipos y atributos de los controles. Para el nombre, combina <code>required</code>, los límites de longitud y un <code>pattern</code> que no cuente los espacios exteriores. Añade botones de envío y limpieza. El navegador bloquea los datos inválidos antes del evento <code>submit</code>.</p>
+  <p>En <code>app.js</code>, intercepta el envío válido, evita la recarga y registra con <code>console.log</code> la solicitud: edad como número y condiciones como array obtenido con <code>FormData.getAll()</code>. Al restablecer, borra el mensaje de confirmación.</p>
+  <p><a href="ENUNCIADO.md">Enunciado y rúbrica sobre 10 puntos</a></p>
+  <section class="panel"><h2>Zona de trabajo: solicitud</h2>
+    <!-- Escribe aquí tu formulario de adopción. -->
+  </section>
+  <h2>Comprueba tu solución</h2>
+  <ol>
+    <li>Abre la consola del navegador. Prueba con «Laura», <code>laura@centro.es</code>, código <code>01501</code> y edad 18. Sin elegir mascota, el envío debe bloquearse.</li>
+    <li>Elige Gato y marca dos condiciones. Al enviar, comprueba que aparece un solo objeto, con <code>codigoPostal: "01501"</code>, <code>edad: 18</code> y las dos condiciones. Sin casillas, el array debe ser <code>[]</code>.</li>
+    <li>Prueba un nombre de cuatro espacios, el código <code>15A01</code> y la edad 17 por separado: ninguno permite registrar otra solicitud. Pulsa limpiar y vuelve a rellenar: el error anterior no debe impedir el nuevo envío.</li>
+  </ol>
+  <p>Al terminar, compara tu trabajo con la <a href="solucion/index.html">solución de referencia</a>.</p>
+</main></body></html>

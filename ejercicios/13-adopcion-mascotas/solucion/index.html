@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adopción — Refugio Patitas (Solución)</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="contenedor">
+      <a href="../index.html">← Volver a la actividad</a>
+      <h1>Refugio Patitas</h1>
+      <p class="subtitulo">Formulario de solicitud de adopción responsable.</p>
+
+      <form id="formulario-adopcion" class="formulario">
+        <div class="campo">
+          <label for="nombre">Nombre del solicitante</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            minlength="4"
+            maxlength="40"
+            pattern="\s*\S.{2,}\S\s*"
+            title="Escribe al menos 4 caracteres sin contar los espacios exteriores."
+            placeholder="Ej. Laura Martínez"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo electrónico</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Ej. laura@correo.com"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="codigo-postal">Código postal</label>
+          <input
+            type="text"
+            id="codigo-postal"
+            name="codigoPostal"
+            pattern="[0-9]{5}"
+            maxlength="5"
+            inputmode="numeric"
+            placeholder="Ej. 15001"
+            title="Introduce exactamente 5 dígitos numéricos"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="edad">Edad (18 a 99 años)</label>
+          <input
+            type="number"
+            id="edad"
+            name="edad"
+            min="18"
+            max="99"
+            step="1"
+            placeholder="Ej. 28"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="mascota">Mascota preferida</label>
+          <select id="mascota" name="mascota" required>
+            <option value="">Selecciona una mascota...</option>
+            <option value="Perro">Perro</option>
+            <option value="Gato">Gato</option>
+            <option value="Conejo">Conejo</option>
+          </select>
+        </div>
+
+        <fieldset class="grupo-opciones">
+          <legend>Condiciones del hogar (opcional)</legend>
+          <label class="opcion">
+            <input type="checkbox" name="condiciones" value="Vivienda con terraza o jardín" />
+            Vivienda con terraza o jardín
+          </label>
+          <label class="opcion">
+            <input type="checkbox" name="condiciones" value="He tenido mascotas antes" />
+            He tenido mascotas antes
+          </label>
+          <label class="opcion">
+            <input type="checkbox" name="condiciones" value="Convivo con niños pequeños" />
+            Convivo con niños pequeños
+          </label>
+          <label class="opcion">
+            <input type="checkbox" name="condiciones" value="Teletrabajo / tiempo en casa" />
+            Teletrabajo / tiempo en casa
+          </label>
+        </fieldset>
+
+        <div class="acciones">
+          <button type="submit" class="btn-primario">Enviar solicitud</button>
+          <button type="reset" class="btn-secundario">Limpiar</button>
+        </div>
+
+        <p id="estado" class="estado" role="status" aria-live="polite"></p>
+      </form>
+      <p><a href="app.js">Ver el JavaScript resuelto</a></p>
+    </main>
+  </body>
+</html>

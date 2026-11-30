@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inscripción — Torneo PixelCup (Solución)</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="contenedor">
+      <a href="../index.html">← Volver a la actividad</a>
+      <h1>Torneo PixelCup</h1>
+      <p class="subtitulo">Formulario de inscripción de participantes.</p>
+
+      <form id="formulario-torneo" class="formulario">
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            minlength="5"
+            maxlength="50"
+            pattern="\s*\S.{3,}\S\s*"
+            title="Escribe al menos 5 caracteres sin contar los espacios exteriores."
+            placeholder="Ej. Carlos Domínguez"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="alias">Alias (Nick)</label>
+          <input
+            type="text"
+            id="alias"
+            name="alias"
+            pattern="[a-zA-Z0-9_]{3,15}"
+            minlength="3"
+            maxlength="15"
+            placeholder="Ej. pixel_hero99"
+            title="De 3 a 15 caracteres: solo letras sin tildes, números y guion bajo (_)"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="edad">Edad (14 a 30 años)</label>
+          <input
+            type="number"
+            id="edad"
+            name="edad"
+            min="14"
+            max="30"
+            step="1"
+            placeholder="Ej. 19"
+            required
+          />
+        </div>
+
+        <fieldset class="grupo-opciones">
+          <legend>Modalidad</legend>
+          <label class="opcion">
+            <input type="radio" name="modalidad" value="Individual" required />
+            Individual
+          </label>
+          <label class="opcion">
+            <input type="radio" name="modalidad" value="Parejas" />
+            Parejas
+          </label>
+          <label class="opcion">
+            <input type="radio" name="modalidad" value="Equipos (5v5)" />
+            Equipos (5v5)
+          </label>
+        </fieldset>
+
+        <fieldset class="grupo-opciones">
+          <legend>Material necesario (opcional)</legend>
+          <label class="opcion">
+            <input type="checkbox" name="material" value="Traigo portátil propio" />
+            Traigo portátil propio
+          </label>
+          <label class="opcion">
+            <input type="checkbox" name="material" value="Necesito ratón" />
+            Necesito ratón
+          </label>
+          <label class="opcion">
+            <input type="checkbox" name="material" value="Necesito auriculares" />
+            Necesito auriculares
+          </label>
+          <label class="opcion">
+            <input type="checkbox" name="material" value="Juego con mando" />
+            Juego con mando
+          </label>
+        </fieldset>
+
+        <div class="campo">
+          <label for="observaciones">Observaciones (opcional)</label>
+          <textarea
+            id="observaciones"
+            name="observaciones"
+            rows="3"
+            maxlength="120"
+            placeholder="Indica si prefieres horario de mañana o tarde..."
+          ></textarea>
+        </div>
+
+        <div class="acciones">
+          <button type="submit" class="btn-primario">Inscribirse</button>
+          <button type="reset" class="btn-secundario">Limpiar</button>
+        </div>
+
+        <p id="estado" class="estado" role="status" aria-live="polite"></p>
+      </form>
+      <p><a href="app.js">Ver el JavaScript resuelto</a></p>
+    </main>
+  </body>
+</html>

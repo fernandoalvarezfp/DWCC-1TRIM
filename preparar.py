@@ -34,7 +34,7 @@ def main():
             break
     home.extend(["Todos los contenidos de estos siete bloques son evaluables. Busca un método por su nombre o elige un tema. Cada ficha incluye una explicación y un ejemplo con el resultado esperado.",
                  "## Consulta durante el examen",
-                 "Descomprime el ZIP completo y abre **index.html**. Los temas, las ilustraciones y el buscador funcionan desde la carpeta, sin conexión. Usa el buscador para localizar un método en todo el manual o `Ctrl+F` para buscar en la página abierta.",
+                 "Abre **index.html** en la carpeta del manual. Los temas, las ilustraciones y el buscador funcionan desde esa carpeta, sin conexión. Usa el buscador para localizar un método en todo el manual o `Ctrl+F` para buscar en la página abierta.",
                  "Los enlaces **MDN** son lecturas externas para cuando tengas conexión. No necesitas abrirlos para consultar los ejemplos. Puedes probar los de JavaScript en la consola del navegador. Cuando una ficha incluye HTML y JavaScript, coloca el HTML en un archivo local y el JavaScript en un `<script>` debajo. Prueba cada ficha por separado.",
                  "## Temario"])
     links = []

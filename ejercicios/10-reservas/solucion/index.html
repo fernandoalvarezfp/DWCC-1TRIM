@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Solución · P3 · Inscripciones a talleres</title><link rel="stylesheet" href="../../base.css"><script defer src="app.js"></script>
+<main><a href="../index.html">← Volver a la actividad</a><header><p class="sello">Solución de referencia · Proyecto 3 / Formularios · Cadenas · Objetos · Arrays · Eventos</p><h1>Inscripciones a talleres</h1><p>La organización de unas jornadas quiere confirmar cada plaza en el momento de la inscripción. Si alguien cancela, esa plaza debe volver a estar disponible.</p><p><a href="app.js">Ver el JavaScript resuelto</a></p></header>
+<section class="panel"><h2>Solicitud</h2>
+<form id="formulario">
+  <label for="nombre">Nombre</label><input id="nombre" name="nombre" required>
+  <label for="correo">Correo</label><input id="correo" name="correo" type="email" required>
+  <label for="taller">Taller</label>
+  <select id="taller" name="taller" required>
+    <option value="">Elige un taller</option>
+    <option value="foto">Fotografía</option>
+    <option value="radio">Radio</option>
+  </select>
+  <fieldset><legend>Materiales opcionales</legend>
+    <label><input type="checkbox" name="material" value="guía"> Guía</label>
+    <label><input type="checkbox" name="material" value="kit"> Kit</label>
+  </fieldset>
+  <button type="submit">Reservar plaza</button>
+</form>
+<p id="mensaje" aria-live="polite"></p></section>
+<section class="panel"><h2>Plazas libres</h2><ul id="plazas"></ul><h2>Reservas confirmadas</h2><ul id="reservas"></ul></section>
+<ul hidden><li id="fila-plaza"><span></span></li><li id="fila-reserva"><span></span> <button type="button" data-accion="cancelar">Cancelar</button></li></ul>
+<h2>Prueba de recepción</h2><ul><li>Fotografía empieza con 2 plazas y Radio con 1. Inscribe a Ana con <code>ANA@centro.es</code> en Fotografía y ambos materiales: queda 1 plaza y se ven «guía» y «kit».</li><li>Repite con <code>ana@centro.es</code> en Fotografía: no se crea una segunda reserva. El mismo correo sí puede reservar Radio; ahora quedan 0 plazas en Radio.</li><li>Intenta inscribir a Sol en Radio sin materiales: se rechaza sin perder sus datos. Cancela la reserva de Ana en Radio y reintenta la de Sol: se confirma, muestra «Sin material» y no cambia el aforo de Fotografía.</li></ul></main></html>

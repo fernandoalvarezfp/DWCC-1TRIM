@@ -27,4 +27,28 @@ async function formulario(page) {
   return form;
 }
 
-module.exports = { cargar, abrir, formulario };
+// En los ejercicios tipo, el resultado observable es el objeto enviado a la consola.
+async function observarEnvios(page) {
+  await page.evaluate(() => {
+    window.enviosObservados = [];
+    const log = console.log.bind(console);
+    console.log = (...args) => {
+      window.enviosObservados.push(...args.filter(valor => valor !== null && typeof valor === "object"));
+      log(...args);
+    };
+  });
+  return () => page.evaluate(() => window.enviosObservados);
+}
+
+async function comprobarCampoNativo(campo, { invalidos, validos }) {
+  for (const valor of invalidos) {
+    await campo.fill(valor);
+    expect(await campo.evaluate(input => input.matches(":invalid")), `Debe rechazar «${valor}»`).toBe(true);
+  }
+  for (const valor of validos) {
+    await campo.fill(valor);
+    expect(await campo.evaluate(input => input.matches(":valid")), `Debe admitir «${valor}»`).toBe(true);
+  }
+}
+
+module.exports = { cargar, abrir, formulario, observarEnvios, comprobarCampoNativo };

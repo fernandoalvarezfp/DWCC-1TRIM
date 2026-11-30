@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Solución · P2 · La comanda de la cafetería</title><link rel="stylesheet" href="../../base.css"><script defer src="app.js"></script>
+<main><a href="../index.html">← Volver a la actividad</a><header><p class="sello">Solución de referencia · Proyecto 2 / Fundamentos · Objetos · Arrays · DOM · Eventos</p><h1>La comanda de la cafetería</h1><p>Durante el recreo, la persona que atiende necesita tomar un pedido en pocos clics. Una comanda puede cambiar hasta el momento de cobrar.</p><p><a href="app.js">Ver el JavaScript resuelto</a></p></header>
+<section class="panel"><h2>Carta</h2><div id="carta" class="acciones"><button data-id="C">Café · 1,20 €</button><button data-id="T">Tostada · 2,50 €</button><button data-id="Z">Zumo · 1,80 €</button></div>
+<h2>Ticket en curso</h2><ul id="lineas"></ul><output id="total" aria-live="polite">Total: 0,00 €</output><button id="cobrar" disabled>Cobrar</button><p id="ultimo" aria-live="polite">Último cobro: ninguno</p></section>
+<ul hidden><li id="modelo"><span class="detalle"></span> <button type="button" data-accion="restar">Quitar una</button></li></ul>
+<h2>Prueba de recepción</h2><ul><li>Pulsa Café, Café, Tostada: dos líneas; subtotales 2,40 € y 2,50 €; total 4,90 €.</li><li>Quita una unidad de café y cobra: último cobro 3,70 €, ticket vacío, botón de cobro desactivado.</li><li>Añade un zumo y quítalo. La línea desaparece y el último cobro sigue siendo 3,70 €.</li></ul></main></html>

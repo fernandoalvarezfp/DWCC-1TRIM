@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P4 · Directorio de empleados</title>
+  <link rel="stylesheet" href="../base.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <a href="../index.html">← Laboratorio</a>
+    <header>
+      <p class="sello">Proyecto 4 / DOM · Eventos · Formularios</p>
+      <h1>Directorio de empleados</h1>
+      <p>Recepción necesita consultar quién trabaja en el centro y qué puesto ocupa. El equipo empieza vacío. Completa los 10 pasos de <code>app.js</code> para dar de alta personas, cambiar su puesto y retirar su ficha cuando dejen el equipo.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario">Añadir empleado</h2>
+      <form id="formulario-empleado" novalidate>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" required>
+
+        <label for="puesto">Puesto</label>
+        <input id="puesto" name="puesto" required>
+
+        <button id="guardar" type="submit">Añadir</button>
+      </form>
+      <p id="estado" role="status"></p>
+    </section>
+
+    <section aria-labelledby="titulo-lista">
+      <h2 id="titulo-lista">Equipo</h2>
+      <p id="lista-vacia">Todavía no hay empleados.</p>
+      <ul id="lista-empleados"></ul>
+    </section>
+    <h2>Prueba de recepción</h2>
+    <ol>
+      <li>Envía un nombre formado solo por espacios y el puesto «Recepción». Debe aparecer «Introduce un nombre y un puesto.» y la lista debe seguir vacía.</li>
+      <li>Añade a Ana (Recepción) y a Leo (Taller). Verás dos tarjetas con su avatar y desaparecerá el aviso de lista vacía.</li>
+      <li>Pulsa «Editar» en Ana, cambia su puesto a «Biblioteca» y guarda. Deben seguir apareciendo dos tarjetas: solo cambia la de Ana.</li>
+      <li>Vuelve a editar a Ana. Elimina primero a Leo: el formulario debe seguir editando a Ana. Elimina ahora a Ana: el formulario vuelve a «Añadir empleado» y reaparece el aviso de lista vacía.</li>
+    </ol>
+    <p>Consulta los casos por paso en el <a href="README.md">enunciado completo</a>. Al terminar, puedes comparar con la <a href="solucion/index.html">solución de referencia</a>.</p>
+  </main>
+</body>
+</html>

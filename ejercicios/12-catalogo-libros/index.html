@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>P5 · Catálogo de libros</title>
+    <link rel="stylesheet" href="../base.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="contenedor">
+      <a href="../index.html">← Laboratorio</a>
+      <header>
+        <p class="sello">Proyecto 5 / Cadenas · Objetos · Arrays · DOM · Formularios</p>
+        <h1>Catálogo de libros</h1>
+        <p>La biblioteca necesita localizar libros por título o autor, consultar cuánto cuestan los resultados y actualizar el catálogo. Parte de los cuatro libros de <code>app.js</code>. Completa primero los pasos 01–20 sobre datos y después los pasos 21–32 para conectar la interfaz.</p>
+      </header>
+
+      <section class="panel" aria-labelledby="titulo-filtros">
+        <h2 id="titulo-filtros">Explora el catálogo</h2>
+        <div class="campos">
+          <label for="busqueda">Título o autor
+            <input id="busqueda" type="search" placeholder="Prueba con JavaScript o Ana" />
+          </label>
+          <label for="precio-maximo">Precio máximo (€)
+            <input id="precio-maximo" type="number" min="0" step="0.01" placeholder="Sin límite" />
+          </label>
+          <label for="orden">Ordenar por
+            <select id="orden">
+              <option value="original">Orden original</option>
+              <option value="precio-asc">Precio: de menor a mayor</option>
+              <option value="titulo-asc">Título: de A a Z</option>
+            </select>
+          </label>
+        </div>
+        <label class="casilla" for="solo-disponibles">
+          <input id="solo-disponibles" type="checkbox" /> Solo disponibles
+        </label>
+      </section>
+
+      <section aria-labelledby="titulo-catalogo">
+        <h2 id="titulo-catalogo">Libros</h2>
+        <p id="resumen" role="status">El resumen aparecerá al completar el ejercicio.</p>
+        <p id="sin-resultados" hidden>No hay resultados.</p>
+        <!-- Cada tarjeta será un <li> creado con JavaScript. -->
+        <ul id="catalogo" class="rejilla"></ul>
+      </section>
+
+      <section class="panel" aria-labelledby="titulo-formulario">
+        <h2 id="titulo-formulario">Añade un libro</h2>
+        <form id="formulario-libro" novalidate>
+          <!-- novalidate permite practicar la validación con JavaScript. -->
+          <div class="campos">
+            <label for="titulo">Título
+              <input id="titulo" name="titulo" required />
+            </label>
+            <label for="autor">Autor
+              <input id="autor" name="autor" required />
+            </label>
+            <label for="precio">Precio (€)
+              <input id="precio" name="precio" type="number" min="0" step="0.01" required />
+            </label>
+            <label for="etiquetas">Etiquetas separadas por comas
+              <input id="etiquetas" name="etiquetas" placeholder="javascript, web" />
+            </label>
+          </div>
+          <label class="casilla" for="disponible">
+            <input id="disponible" name="disponible" type="checkbox" checked /> Disponible
+          </label>
+          <button type="submit">Añadir libro</button>
+          <p id="mensaje-formulario" role="status"></p>
+        </form>
+      </section>
+      <h2>Prueba de recepción</h2>
+      <ol>
+        <li>Al abrir, deben aparecer cuatro libros: total 90.00 € y media 22.50 €. Ordena por precio: verás 15, 20, 25 y 30 €. Vuelve al orden original.</li>
+        <li>Busca « ANA », marca «Solo disponibles» y fija el máximo en 25. Debe quedar «JavaScript desde cero»: total y media 20.00 €.</li>
+        <li>Con esos filtros, añade «Guía de aula», de Luis, sin precio: debe aparecer un error sin borrar los campos. Escribe 0 y reintenta. El alta debe quedar guardada aunque el libro no coincida con la búsqueda.</li>
+        <li>Borra la búsqueda y cambia el precio máximo a 0: solo debe aparecer la guía. Elimínala y comprueba que no hay resultados, el total y la media son 0.00 €. Quita todos los filtros para recuperar los cuatro libros iniciales.</li>
+        <li>En «Precio máximo», sustituye 0 por un signo <code>-</code> solo. La lista debe quedar vacía y <code>#resumen</code> debe avisar de que falta completar el precio máximo. Borra el signo: deben volver los cuatro libros y su total de 90.00 €.</li>
+      </ol>
+      <p>Consulta los casos por paso en el <a href="README.md">enunciado completo</a>. Al terminar, puedes comparar con la <a href="solucion/index.html">solución de referencia</a>.</p>
+    </main>
+  </body>
+</html>

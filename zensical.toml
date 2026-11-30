@@ -1,5 +1,6 @@
 [project]
 site_name = "DWCC · Primer trimestre"
+site_url = "https://fernandoalvarezfp.github.io/DWCC-1TRIM/"
 site_description = "Cuaderno de JavaScript para el alumnado de Desarrollo web en entorno cliente."
 docs_dir = "fuentes-web"
 site_dir = "site"

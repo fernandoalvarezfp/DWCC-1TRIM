@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>14 · Inscripción al torneo PixelCup</title>
+  <link rel="stylesheet" href="../base.css">
+  <script defer src="app.js"></script>
+</head>
+<body><main>
+  <a href="../index.html">← Laboratorio</a>
+  <header>
+    <p class="sello">14 / Ejercicio tipo de formularios · HTML + JS</p>
+    <h1>Inscripción al torneo PixelCup</h1>
+    <p>La organización necesita una modalidad por participante y una lista del material que llevará o necesitará. Recoge la inscripción y muéstrala en la consola sin recargar la página.</p>
+  </header>
+  <h2>Tu encargo</h2>
+  <p>Construye el formulario en la zona de trabajo de <code>index.html</code>. Asocia los controles a etiquetas, añade ejemplos de entrada y usa estos nombres para los campos y las propiedades del objeto:</p>
+  <ul>
+    <li><code>nombre</code>: obligatorio, de 5 a 50 caracteres. Comprueba la longitud mínima después de quitar los espacios exteriores.</li>
+    <li><code>alias</code>: obligatorio, de 3 a 15 caracteres; admite solo letras de la A a la Z (mayúsculas o minúsculas), dígitos y guion bajo. Usa <code>pattern</code>.</li>
+    <li><code>edad</code>: entero obligatorio entre 14 y 30, ambos incluidos.</li>
+    <li><code>modalidad</code>: grupo obligatorio de botones de opción con valores «Individual», «Parejas» y «Equipos (5v5)». Solo se puede elegir uno.</li>
+    <li><code>material</code>: casillas opcionales con valores «Traigo portátil propio», «Necesito ratón», «Necesito auriculares» y «Juego con mando». Agrupa modalidad y material en sendos <code>fieldset</code> con leyenda.</li>
+    <li><code>observaciones</code>: área de texto opcional, máximo 120 caracteres.</li>
+  </ul>
+  <p>Valida en el HTML con los tipos y atributos de los controles. Para el nombre, combina <code>required</code>, los límites de longitud y un <code>pattern</code> que no cuente los espacios exteriores. Añade botones de envío y limpieza. El navegador bloquea los datos inválidos antes del evento <code>submit</code>.</p>
+  <p>En <code>app.js</code>, intercepta el envío válido, evita la recarga y recoge la inscripción con <code>FormData</code>. Muestra con <code>console.log</code> el objeto con la edad numérica, la modalidad elegida y el array de materiales. Al restablecer, borra el mensaje de confirmación.</p>
+  <p><a href="ENUNCIADO.md">Enunciado y rúbrica sobre 10 puntos</a></p>
+  <section class="panel"><h2>Zona de trabajo: inscripción</h2>
+    <!-- Escribe aquí tu formulario de inscripción. -->
+  </section>
+  <h2>Comprueba tu solución</h2>
+  <ol>
+    <li>Abre la consola. Prueba «Carlos Vega», alias <code>pixel-7</code> y edad 14. Elige Individual: el guion medio impide el envío. Cambia el alias a <code>pixel_7</code>.</li>
+    <li>Cambia de Individual a Parejas y marca «Necesito ratón» y «Juego con mando». Envía: debe aparecer un solo objeto con modalidad «Parejas», edad 14, dos materiales y observaciones vacías.</li>
+    <li>Prueba una edad de 31 y un nombre de cinco espacios por separado. Pulsa limpiar: se desmarcan modalidad y material y desaparecen los avisos. Repite con datos válidos sin material: debe salir <code>material: []</code>.</li>
+  </ol>
+  <p>Al terminar, compara tu trabajo con la <a href="solucion/index.html">solución de referencia</a>.</p>
+</main></body></html>

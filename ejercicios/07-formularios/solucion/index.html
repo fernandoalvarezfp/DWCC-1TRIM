@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Solución · 07 · Objetos perdidos</title><link rel="stylesheet" href="../../base.css"><script defer src="app.js"></script>
+<main><a href="../index.html">← Volver a la actividad</a><header><p class="sello">Solución de referencia · 07 / Formularios · HTML + JS</p><h1>Objetos perdidos</h1><p>Conserjería quiere registrar avisos de objetos encontrados. Necesita saber qué objeto es, cómo contactar y qué días puede acudir su propietario.</p><p><a href="app.js">Ver el JavaScript resuelto</a></p></header>
+<section class="panel"><h2>Nuevo aviso</h2>
+<form id="formulario">
+  <label for="objeto">Descripción del objeto</label>
+  <input id="objeto" name="objeto" required minlength="3" aria-describedby="error-objeto">
+  <small id="error-objeto" aria-live="polite"></small>
+  <label for="correo">Correo de contacto</label>
+  <input id="correo" name="email" type="email" required>
+  <fieldset><legend>Días para recogerlo</legend>
+    <label><input type="checkbox" name="dia" value="lunes"> Lunes</label>
+    <label><input type="checkbox" name="dia" value="jueves"> Jueves</label>
+  </fieldset>
+  <div class="acciones"><button type="submit">Registrar aviso</button><button type="reset">Restablecer</button></div>
+</form>
+<p id="aviso" aria-live="polite"></p></section>
+<h2>Comprueba tu solución</h2><ul><li>«USB», «ana@centro.es» y las dos casillas → el resumen incluye el objeto, el correo y ambos días; no se recarga la página.</li><li>Prueba tres espacios o un correo «ana»: no se genera un aviso. Corrige los campos y envía pulsando Intro desde el correo.</li><li>Sin casillas → «Sin preferencia». Restablece tras un error y comprueba que el mensaje desaparece.</li></ul></main></html>

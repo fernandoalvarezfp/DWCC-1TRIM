@@ -291,7 +291,7 @@ campo.addEventListener("blur", () => {
 
 !!! tip "Comprueba el camino de vuelta al estado válido"
 
-    Escribe `admin` y después `ana`: el mensaje debe desaparecer y se debe poder enviar. Vacía luego el campo: `required` sigue aplicándose aunque hayas borrado el error personalizado.
+    Escribe `admin`: junto al campo aparece «Ese nombre está reservado» y en la consola `campo.validity.valid` devuelve `false`. Cambia el texto a `ana`: el aviso desaparece y la misma consulta devuelve `true`. Vacía luego el campo: `campo.validity.valueMissing` devuelve `true` porque `required` sigue aplicándose aunque hayas borrado el error personalizado.
 
 ### Una regla que depende de dos campos
 

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Directorio de empleados — Solución</title>
+  <link rel="stylesheet" href="../estilos.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <a href="../index.html">← Volver a la actividad</a>
+    <h1>Directorio de empleados</h1>
+    <p>Añade, edita o elimina personas del equipo. Todas las tarjetas usan la misma imagen local.</p>
+    <p><a href="app.js">Ver el JavaScript resuelto</a></p>
+
+    <section aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario">Añadir empleado</h2>
+      <form id="formulario-empleado" novalidate>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" required>
+
+        <label for="puesto">Puesto</label>
+        <input id="puesto" name="puesto" required>
+
+        <button id="guardar" type="submit">Añadir</button>
+      </form>
+      <p id="estado" role="status"></p>
+    </section>
+
+    <section aria-labelledby="titulo-lista">
+      <h2 id="titulo-lista">Equipo</h2>
+      <p id="lista-vacia">Todavía no hay empleados.</p>
+      <ul id="lista-empleados"></ul>
+    </section>
+  </main>
+</body>
+</html>
